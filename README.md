@@ -92,6 +92,9 @@ This repository tracks notable **commercial managed API gateway platforms**, **c
 - **[Envoy Gateway](https://github.com/envoyproxy/gateway)** [<img src="https://img.shields.io/github/stars/envoyproxy/gateway?style=social&color=white" alt="Envoy Gateway Stars"/>](https://github.com/envoyproxy/gateway/stargazers) 🌉  
   **Official Kubernetes Gateway API implementation based on Envoy**, Apache-2.0 licensed. Provides standard declarative Kubernetes custom resources (CRDs) for managing Envoy proxies. **Best for standard Kubernetes Gateway API implementation**.
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [<img src="https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white" alt="ai-panel Stars"/>](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  **Self-hosted AI API gateway written in Go**, MIT licensed. **OpenAI- and Anthropic-compatible endpoints**, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing. **Best for self-hosted AI API routing and token relay**.
+
 ---
 
 ### ⚙️ Full API Management Platforms
